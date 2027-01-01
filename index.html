@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
   <head>
+<script>try{if(location.search.indexOf("fixstore=1")>-1){var ks=["mono_ai_beautify_schemes_v1","mono_ai_custom_icons_v1","mono_ai_wallpaper_v1"];ks.forEach(function(k){try{localStorage.removeItem(k)}catch(e){}});var go=function(){location.replace(location.pathname+"?fixed=1")};try{var rq=indexedDB.open("mono_ai_indexeddb_v1",1);rq.onsuccess=function(){try{var db=rq.result;var tx=db.transaction("key_value","readwrite");var st=tx.objectStore("key_value");ks.forEach(function(k){try{st.delete(k)}catch(e){}});tx.oncomplete=go;tx.onerror=go;setTimeout(go,1500)}catch(e){go()}};rq.onerror=go;rq.onblocked=go;setTimeout(go,2500)}catch(e){go()}}}catch(e){}</script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>Petrichor</title>
